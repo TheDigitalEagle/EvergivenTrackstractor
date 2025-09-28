@@ -1,0 +1,7 @@
+# Ignore input/output payloads
+source/
+out/
+
+# Python build artifacts
+__pycache__/
+*.pyc
